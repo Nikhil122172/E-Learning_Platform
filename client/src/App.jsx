@@ -38,7 +38,8 @@ const Navigation = () => {
           <div className="flex">
             <div className="flex-shrink-0 flex items-center">
               <FaGraduationCap className="h-8 w-8 text-indigo-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900">EduNexus</span>
+              {/* <span className="ml-2 text-xl font-bold text-gray-900">EduNexus</span> */}
+              <span className="ml-2 text-xl font-bold text-gray-900">Motipur Coaching Center</span>
             </div>
             <div className="hidden sm:ml-6 sm:flex sm:space-x-8">
               <Link
